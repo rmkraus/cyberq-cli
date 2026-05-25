@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cyberq-cli"
+version = "1.0.0"
+description = "CLI client for the CyberQ Wifi Temperature Controller"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Ryan Kraus", email = "rmkraus@example.com"},
+]
+requires-python = ">=3.8"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: System :: Hardware",
+]
+
+[project.scripts]
+cyberq = "cyberq.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["cyberq*"]
+
+[project.urls]
+Homepage = "https://github.com/rmkraus/cyberq-cli"
+Repository = "https://github.com/rmkraus/cyberq-cli"
+Issues = "https://github.com/rmkraus/cyberq-cli/issues"
